@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  position: relative;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+}
+
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 35px; 
+}
+
+.toggle-eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+}
+
+.toggle-eye svg {
+  width: 20px;
+  height: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#loginBtn {
+  background: #2575fc;
+  color: white;
+}
+
+#loginBtn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.reset {
+  background: #ff6b6b;
+  color: white;
+}
+
+#msg {
+  margin-top: 10px;
+  font-size: 14px;
+
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+.c1 {
+  width: 120px;
+  height: 120px;
+  background: pink;
+  top: -40px;
+  left: -40px;
+}
+
+.c2 {
+  width: 150px;
+  height: 150px;
+  background: lightblue;
+  bottom: -50px;
+  right: -50px;
+}
+};
